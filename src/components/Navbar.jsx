@@ -34,10 +34,12 @@ export default function Navbar() {
       }`}
     >
       <nav className="container-x flex items-center justify-between h-16">
-        <Link to="/" className="flex items-center gap-2">
-          <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-brand-600 to-brand-900 flex items-center justify-center">
-            <Stethoscope className="text-white" size={20} />
-          </div>
+        <Link to="/" className="flex items-center gap-3">
+          <img
+            src="/logo-circle.png"
+            alt="Medical Healthcare Partners Logo"
+            className="w-11 h-11 object-contain shrink-0"
+          />
           <div className="leading-tight">
             <p className="text-sm font-bold text-gray-900">
               Medical Healthcare

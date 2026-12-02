@@ -16,8 +16,12 @@ export default function Footer() {
       <div className="container-x py-14 grid md:grid-cols-4 gap-10">
         <div>
           <div className="flex items-center gap-2 mb-4">
-            <div className="w-10 h-10 rounded-lg bg-brand-600 flex items-center justify-center">
-              <Stethoscope className="text-white" size={20} />
+            <div className="w-10 h-10 rounded-lg flex items-center justify-center">
+              <img
+                src="/logo-circle.png"
+                alt="Medical Healthcare Partners Logo"
+                className="w-11 h-11 object-contain shrink-0"
+              />
             </div>
             <span className="font-bold text-white">
               Medical Healthcare Partners

@@ -295,11 +295,6 @@ export default function About() {
                 photo: "/team/chairman.png",
               },
               {
-                name: "Jean de Dieu NZARAMIYIMANA",
-                role: "IT Engineer",
-                photo: "/team/chairman.png",
-              },
-              {
                 name: "Chadrack MUKUNZI",
                 role: "Graphics Designer",
                 photo: "/team/chairman.png",
