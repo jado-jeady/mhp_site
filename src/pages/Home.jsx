@@ -36,10 +36,10 @@ export default function Home() {
   }, []);
 
   const stats = [
-    { icon: Users, value: "10K+", label: "Patients Served" },
-    { icon: Stethoscope, value: "50+", label: "Verified Doctors" },
-    { icon: Building2, value: "15+", label: "Partner Hospitals" },
-    { icon: Award, value: "99%", label: "Satisfaction Rate" },
+    { icon: Users, value: "170+", label: "Patients Served" },
+    { icon: Stethoscope, value: "2+", label: "Verified Doctors" },
+    { icon: Building2, value: "10+", label: "Partner Hospitals" },
+    { icon: Award, value: "79%", label: "Satisfaction Rate" },
   ];
 
   const features = [
@@ -95,11 +95,11 @@ export default function Home() {
         <div className="container-x relative py-20 lg:py-28 grid lg:grid-cols-2 gap-12 items-center">
           <div>
             <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-100 text-brand-700 text-xs font-semibold mb-5">
-              <Sparkles size={14} /> Rwanda's Healthcare Network
+              Rwanda's Healthcare Network
             </span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-gray-900 leading-tight">
               Quality healthcare,{" "}
-              <span className="text-brand-600">right at your fingertips.</span>
+              <span className="text-brand-600">Right at your Fingertips.</span>
             </h1>
             <p className="mt-6 text-lg text-gray-600 leading-relaxed max-w-xl">
               Medical Healthcare Partners connects you with verified doctors and
@@ -182,7 +182,7 @@ export default function Home() {
         <div className="container-x">
           <SectionHeading
             eyebrow="Why Choose Us"
-            title="Healthcare, reimagined for Rwanda"
+            title="Healthcare, Re-imagined for Rwanda"
             description="We're building the bridge between patients and providers with technology that puts care first."
           />
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
